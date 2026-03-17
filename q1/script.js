@@ -9,5 +9,5 @@ document.getElementById("form").addEventListener("submit",(e)=>{
    }else{
      result.textContent = "Odd Number";
    }
-   document.getElementById("result").textContent = "result: " + result;
+
 });

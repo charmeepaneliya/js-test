@@ -16,5 +16,5 @@ document.getElementById("form").addEventListener("submit",(e)=>{
 
   // document.getElementById("result").textContent = "result: " + result;
 
-  result.textContent = "result: " + result;
+  // result.textContent = "result: " + result;
 });

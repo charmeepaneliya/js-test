@@ -1,11 +1,24 @@
 document.getElementById("form").addEventListener("submit",(e)=>{
   e.preventDefault();
 
-  let num = Number(document.getelementByid("num").value);
+  let num = Number(document.getElementById("num").value);
   let result = document.getElementById("result");
-  let count = 0;
+  let output = "";
+  
 
-  for(let i=0 ; i<=num ; i++){
+  for(let i=2 ; i<=num ; i++){
+    let count = 0;
+
+    for(let j=1;j<=i;j++){
+      if(i%j==0){
+        count++;
+      }
+    }
+
+    if(count == 2){
+      output += i + " ";
+    }
     
   }
+  result.textContent = output;
 });
